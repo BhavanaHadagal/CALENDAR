@@ -1,8 +1,8 @@
 import React, { useContext } from "react";
-import { CalenderContext } from "../context/CalenderContext";
+import { CalendarContext } from "../context/CalendarContext";
 
 const EventLabels = () => {
-  const { eventLabels, updateEventLabel } = useContext(CalenderContext);
+  const { eventLabels, updateEventLabel } = useContext(CalendarContext);
   
   return (
     <>

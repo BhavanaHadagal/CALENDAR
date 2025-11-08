@@ -1,11 +1,11 @@
 import React, { useContext, useEffect, useState } from "react";
 import dayjs from "dayjs";
 import { getMonth } from "../utils";
-import { CalenderContext } from "../context/CalenderContext";
+import { CalendarContext } from "../context/CalendarContext";
 
-const Calender = () => {
+const Calendar = () => {
   const { monthIdx, setCalenderMonth, daySelected, setDaySelected } =
-    useContext(CalenderContext);
+    useContext(CalendarContext);
   const [currentMonthIndex, setCurrentMonthIndex] = useState(dayjs().month());
   const [currentMonth, setCurrentMonth] = useState(getMonth());
 
@@ -87,4 +87,4 @@ const Calender = () => {
   );
 };
 
-export default Calender;
+export default Calendar;

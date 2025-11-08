@@ -1,11 +1,11 @@
 import React, { useContext, useEffect, useState } from "react";
 import dayjs from "dayjs";
-import { CalenderContext } from "../context/CalenderContext";
+import { CalendarContext } from "../context/CalendarContext";
 
 const Day = ({ day, rowIdx }) => {
   const [dayEvents, setDayEvents] = useState([]);
   const { setDaySelected, setShowEvent, filteredEvents, setSelectedEvent } =
-    useContext(CalenderContext);
+    useContext(CalendarContext);
   const getcurrentDay = () => {
     return day.format("DD-MM-YY") === dayjs().format("DD-MM-YY")
       ? "bg-blue-600 text-white rounded-full w-7"

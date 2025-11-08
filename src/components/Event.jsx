@@ -1,11 +1,11 @@
 import React, { useContext, useState } from "react";
-import { CalenderContext } from "../context/CalenderContext";
+import { CalendarContext } from "../context/CalendarContext";
 
 const labels = ["indigo", "gray", "green", "blue", "red", "purple"];
 
 const Event = () => {
   const { daySelected, setShowEvent, dispatchEvent, selectedEvent } =
-    useContext(CalenderContext);
+    useContext(CalendarContext);
   const [title, setTitle] = useState(selectedEvent ? selectedEvent.title : "");
   const [description, setDescription] = useState(
     selectedEvent ? selectedEvent.description : ""

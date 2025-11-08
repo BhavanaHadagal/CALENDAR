@@ -3,12 +3,12 @@ import Header from "./components/Header.jsx";
 import Sidebar from "./components/Sidebar.jsx";
 import MonthGrid from "./components/MonthGrid.jsx";
 import { useState, useContext, useEffect } from "react";
-import { CalenderContext } from "./context/CalenderContext.jsx";
+import { CalendarContext } from "./context/CalendarContext.jsx";
 import Event from "./components/Event.jsx";
 
 const App = () => {
   const [currentMonth, setCurrentMonth] = useState(getMonth());
-  const { monthIdx, showEvent } = useContext(CalenderContext);
+  const { monthIdx, showEvent } = useContext(CalendarContext);
 
   useEffect(() => {
     setCurrentMonth(getMonth(monthIdx));

@@ -1,10 +1,10 @@
 import React, { useContext } from "react";
 import logo from "../assets/logo.png";
-import { CalenderContext } from "../context/CalenderContext";
+import { CalendarContext } from "../context/CalendarContext";
 import dayjs from "dayjs";
 
 const Header = () => {
-  const { monthIdx, setMonthIdx } = useContext(CalenderContext);
+  const { monthIdx, setMonthIdx } = useContext(CalendarContext);
 
   const handlePreviousMonth = () => {
     setMonthIdx(monthIdx - 1);

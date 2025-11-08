@@ -1,7 +1,7 @@
 import { createContext, useEffect, useReducer, useState, useMemo } from "react";
 import dayjs from "dayjs";
 
-export const CalenderContext = createContext();
+export const CalendarContext = createContext();
 
 const savedEventsReducer = (state, { type, payload }) => {
   switch (type) {
@@ -22,7 +22,7 @@ const initEvents = () => {
   return parsedEvents;
 };
 
-const CalenderContextProvider = (props) => {
+const CalendarContextProvider = (props) => {
   const [monthIdx, setMonthIdx] = useState(dayjs().month());
   const [calenderMonth, setCalenderMonth] = useState(null);
   const [daySelected, setDaySelected] = useState(dayjs());
@@ -98,10 +98,10 @@ const CalenderContextProvider = (props) => {
     filteredEvents,
   };
   return (
-    <CalenderContext.Provider value={value}>
+    <CalendarContext.Provider value={value}>
       {props.children}
-    </CalenderContext.Provider>
+    </CalendarContext.Provider>
   );
 };
 
-export default CalenderContextProvider;
+export default CalendarContextProvider;

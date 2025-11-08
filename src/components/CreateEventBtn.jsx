@@ -1,9 +1,9 @@
 import React, { useContext } from "react";
 import plus from "../assets/plus.svg";
-import { CalenderContext } from "../context/CalenderContext";
+import { CalendarContext } from "../context/CalendarContext";
 
 const CreateEventBtn = () => {
-  const { setShowEvent } = useContext(CalenderContext);
+  const { setShowEvent } = useContext(CalendarContext);
   
   return (
     <button
