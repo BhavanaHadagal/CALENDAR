@@ -35,7 +35,6 @@ const CalendarContextProvider = (props) => {
     [],
     initEvents
   );
-
   const filteredEvents = useMemo(() => {
     return savedEvents.filter((e) =>
       eventLabels
@@ -44,23 +43,19 @@ const CalendarContextProvider = (props) => {
         .includes(e.label)
     );
   }, [savedEvents, eventLabels]);
-
   useEffect(() => {
     if (calenderMonth !== null) {
       setMonthIdx(calenderMonth);
     }
   }, [calenderMonth]);
-
   useEffect(() => {
     if (!showEvent) {
       setSelectedEvent(null);
     }
   }, [showEvent]);
-
   useEffect(() => {
     localStorage.setItem("savedEvents", JSON.stringify(savedEvents));
   }, [savedEvents]);
-
   useEffect(() => {
     setEventLabels((prevlbs) => {
       return [...new Set(savedEvents.map((e) => e.label))].map((label) => {
@@ -72,7 +67,6 @@ const CalendarContextProvider = (props) => {
       });
     });
   }, [savedEvents]);
-
   const updateEventLabel = (label) => {
     setEventLabels(
       eventLabels.map((lbl) => (lbl.label === label.label ? label : lbl))
