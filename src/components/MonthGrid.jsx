@@ -1,8 +1,7 @@
-import React from 'react'
-import Day from './Day.jsx'
+import React from "react";
+import Day from "./Day.jsx";
 
-const MonthGrid = ({month}) => {
-
+const MonthGrid = ({ month }) => {
   return (
     <div className="flex-1 grid grid-cols-7 grid-rows-5">
       {month.map((row, i) => (
@@ -13,7 +12,7 @@ const MonthGrid = ({month}) => {
         </React.Fragment>
       ))}
     </div>
-  )
-}
+  );
+};
 
-export default MonthGrid
+export default MonthGrid;
